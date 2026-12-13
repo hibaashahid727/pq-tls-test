@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post-Quantum TLS Test Results</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 2rem auto; max-width: 960px; color: #222; line-height: 1.5; padding: 0 1rem; }
+  h1 { color: #1f3864; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #aaa; padding: 0.5rem; text-align: left; vertical-align: middle; }
+  th { background: #d9e2f3; }
+  .bar { background: #2f5496; height: 14px; display: inline-block; vertical-align: middle; margin-right: 0.5rem; }
+  .fail { color: #9c0006; }
+  .box { background: #fff2cc; border: 1px solid #d6b656; padding: 0.75rem 1rem; }
+  footer { color: #555; font-size: 0.9rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>Post-Quantum TLS Test Results</h1>
+<p>Each site was checked with two handshakes: a <strong>hybrid</strong> probe that offers the quantum-safe group
+X25519MLKEM768 (and X25519 as a fallback), and a <strong>classical</strong> probe that offers only X25519.
+The table shows how many bytes the first handshake message (ClientHello) takes up in each case.</p>
+
+<table>
+<thead>
+<tr><th>Site</th><th>Hybrid probe: lock chosen</th><th>Hybrid bytes</th><th>Classical probe: lock chosen</th><th>Classical bytes</th><th>Extra bytes for the hybrid lock</th></tr>
+</thead>
+<tbody>
+<tr><td>google.com</td><td>Post-quantum (X25519MLKEM768)</td><td>1429</td><td>X25519</td><td>243</td><td><div class='bar' style='width:100%'></div><span>1,186 bytes</span></td></tr>
+<tr><td>cloudflare.com</td><td>Post-quantum (X25519MLKEM768)</td><td>1433</td><td>X25519</td><td>247</td><td><div class='bar' style='width:100%'></div><span>1,186 bytes</span></td></tr>
+<tr><td>ezviz7.com</td><td colspan='5' class='fail'>No result: dns_failure</td></tr>
+</tbody>
+</table>
+
+<div class="box">
+<strong>What this page does not show.</strong> Handshake time is not reported. The scanner's timer includes
+OpenSSL's startup, so its numbers cannot be used as the cost of the quantum-safe lock.<br>
+Sample: a small number of test sites, one connection per probe, one network.
+</div>
+
+<footer>Data run: 2026-12-13. Source: results CSV from pq_tls_scanner.py. Wireshark checks of these sizes
+are listed in the accompanying workbook.</footer>
+</body>
+</html>

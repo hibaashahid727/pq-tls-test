@@ -1,0 +1,4 @@
+# Ad, analytics and tracking services, not websites people visit.
+# Starting list only; extend it when you see more.
+appsflyersdk.com
+centinel-analytica.com

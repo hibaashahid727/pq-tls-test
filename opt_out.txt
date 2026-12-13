@@ -1,0 +1,1 @@
+# Sites that asked not to be scanned. One domain per line.

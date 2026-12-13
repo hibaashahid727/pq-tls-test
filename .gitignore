@@ -1,0 +1,9 @@
+# Packet captures contain traffic details; keep them out of the repository
+*.pcap
+*.pcapng
+
+# Editor and backup files
+*.backup.py
+*~
+__pycache__/
+*.pyc
