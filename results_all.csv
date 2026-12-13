@@ -1,0 +1,13 @@
+timestamp_utc,vantage,domain,ip,asn,asn_org,probe,success,tls_version,negotiated_group,pq_negotiated,clienthello_bytes,tcp_connect_ms,handshake_ms,error
+2026-12-13T08:56:59+00:00,home,google.com,142.250.202.142,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,48.6,385.5,
+2026-12-13T08:57:01+00:00,home,google.com,142.250.202.142,,,classical,True,TLSv1.3,X25519,False,243,48.6,442.6,
+2026-12-13T08:57:03+00:00,home,cloudflare.com,104.16.132.229,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,30.5,209.4,
+2026-12-13T08:57:06+00:00,home,cloudflare.com,104.16.132.229,,,classical,True,TLSv1.3,X25519,False,247,30.5,226.8,
+2026-12-13T08:57:08+00:00,home,ezviz7.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-13T08:57:10+00:00,home,ezviz7.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-13T10:08:43+00:00,hostel,google.com,142.250.201.110,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,49.6,361.6,
+2026-12-13T10:08:45+00:00,hostel,google.com,142.250.201.110,,,classical,True,TLSv1.3,X25519,False,243,49.6,437.7,
+2026-12-13T10:08:48+00:00,hostel,cloudflare.com,104.16.133.229,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,151.9,166.9,
+2026-12-13T10:08:50+00:00,hostel,cloudflare.com,104.16.133.229,,,classical,True,TLSv1.3,X25519,False,247,151.9,598.6,
+2026-12-13T10:08:54+00:00,hostel,ezviz7.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-13T10:08:56+00:00,hostel,ezviz7.com,,,,classical,False,,,False,,,,dns_failure
