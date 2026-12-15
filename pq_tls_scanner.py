@@ -141,7 +141,7 @@ def probe(binary, domain, groups, timeout):
         info["tls_version"] = m.group(1)
 
     # Handshake counts as successful if we got a version and a ServerHello
-    if info["tls_version"] and (info["negotiated_group"] or "ServerHello" in out):
+    if info["tls_version"] and info["negotiated_group"] not in ("", "<NULL>"):
         info["success"] = True
     else:
         err = [l for l in out.splitlines()

@@ -1,0 +1,201 @@
+timestamp_utc,vantage,domain,ip,asn,asn_org,probe,success,tls_version,negotiated_group,pq_negotiated,clienthello_bytes,tcp_connect_ms,handshake_ms,error
+2026-12-15T11:50:52+00:00,home,houseofshipping.pk,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-15T11:50:54+00:00,home,houseofshipping.pk,,,,classical,False,,,False,,,,dns_failure
+2026-12-15T11:50:56+00:00,home,google.com.pk,142.250.202.3,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,48.3,311.5,
+2026-12-15T11:50:59+00:00,home,google.com.pk,142.250.202.3,,,classical,True,TLSv1.3,X25519,False,246,48.3,312.5,
+2026-12-15T11:51:01+00:00,home,vu.edu.pk,111.68.103.36,,,hybrid,False,TLSv1.3,<NULL>,False,1428,11.4,52.1,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:51:03+00:00,home,vu.edu.pk,111.68.103.36,,,classical,False,TLSv1.3,<NULL>,False,242,11.4,69.4,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:51:06+00:00,home,daraz.pk,47.246.174.148,,,hybrid,False,TLSv1.3,<NULL>,False,1427,127.5,494.7,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:51:08+00:00,home,daraz.pk,47.246.174.148,,,classical,False,TLSv1.3,<NULL>,False,241,127.5,266.7,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:51:12+00:00,home,punjab.gov.pk,103.226.216.120,,,hybrid,True,TLSv1.3,X25519,False,1432,27.1,2098.6,
+2026-12-15T11:51:14+00:00,home,punjab.gov.pk,103.226.216.120,,,classical,True,TLSv1.3,X25519,False,246,27.1,70.2,
+2026-12-15T11:51:16+00:00,home,priceoye.pk,104.20.35.152,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,106.0,357.8,
+2026-12-15T11:51:19+00:00,home,priceoye.pk,104.20.35.152,,,classical,True,TLSv1.3,X25519,False,244,106.0,411.0,
+2026-12-15T11:51:21+00:00,home,bisp.gov.pk,104.21.43.243,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,122.8,391.7,
+2026-12-15T11:51:24+00:00,home,bisp.gov.pk,104.21.43.243,,,classical,True,TLSv1.3,X25519,False,244,122.8,469.0,
+2026-12-15T11:51:26+00:00,home,pitc.com.pk,163.61.25.12,,,hybrid,False,TLSv1.3,<NULL>,False,1430,15.6,134.0,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:51:28+00:00,home,pitc.com.pk,163.61.25.12,,,classical,False,TLSv1.3,<NULL>,False,244,15.6,55.4,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:51:32+00:00,home,sapphireonline.pk,64.68.202.16,,,hybrid,True,TLSv1.3,X25519,False,1436,254.6,1117.1,
+2026-12-15T11:51:35+00:00,home,sapphireonline.pk,64.68.202.16,,,classical,True,TLSv1.3,X25519,False,250,254.6,776.1,
+2026-12-15T11:51:39+00:00,home,punjabpolice.gov.pk,103.226.216.195,,,hybrid,True,TLSv1.3,X25519,False,1438,1033.2,1699.5,
+2026-12-15T11:51:43+00:00,home,punjabpolice.gov.pk,103.226.216.195,,,classical,True,TLSv1.3,X25519,False,252,1033.2,2086.4,
+2026-12-15T11:51:46+00:00,home,cmpunjabrashancard.pk,172.67.145.162,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1440,107.5,418.2,
+2026-12-15T11:51:48+00:00,home,cmpunjabrashancard.pk,172.67.145.162,,,classical,True,TLSv1.3,X25519,False,254,107.5,379.6,
+2026-12-15T11:51:51+00:00,home,jang.com.pk,104.18.86.101,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,34.9,378.3,
+2026-12-15T11:51:53+00:00,home,jang.com.pk,104.18.86.101,,,classical,True,TLSv1.3,X25519,False,244,34.9,343.0,
+2026-12-15T11:51:55+00:00,home,psca.gop.pk,103.119.125.20,,,hybrid,True,TLSv1.3,X25519,False,1430,25.5,88.5,
+2026-12-15T11:51:57+00:00,home,psca.gop.pk,103.119.125.20,,,classical,True,TLSv1.3,X25519,False,244,25.5,64.0,
+2026-12-15T11:52:00+00:00,home,saya.pk,23.227.38.65,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1426,117.6,395.9,
+2026-12-15T11:52:02+00:00,home,saya.pk,23.227.38.65,,,classical,True,TLSv1.3,X25519,False,240,117.6,344.0,
+2026-12-15T11:52:04+00:00,home,pesrp.edu.pk,116.58.56.30,,,hybrid,True,TLSv1.3,X25519,False,1431,9.7,86.8,
+2026-12-15T11:52:06+00:00,home,pesrp.edu.pk,116.58.56.30,,,classical,True,TLSv1.3,X25519,False,245,9.7,61.8,
+2026-12-15T11:52:09+00:00,home,tribune.com.pk,104.18.193.13,,,hybrid,False,TLSv1.3,<NULL>,False,1433,142.7,314.1,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:52:11+00:00,home,tribune.com.pk,104.18.193.13,,,classical,False,TLSv1.3,<NULL>,False,247,142.7,65.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:52:13+00:00,home,olx.com.pk,108.139.86.68,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,44.9,308.3,
+2026-12-15T11:52:16+00:00,home,olx.com.pk,108.139.86.68,,,classical,True,TLSv1.3,X25519,False,243,44.9,161.4,
+2026-12-15T11:52:18+00:00,home,aiou.edu.pk,45.64.25.46,,,hybrid,False,TLSv1.3,<NULL>,False,1430,6.3,40.5,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:52:20+00:00,home,aiou.edu.pk,45.64.25.46,,,classical,False,TLSv1.3,<NULL>,False,244,6.3,30.4,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:52:23+00:00,home,limelight.pk,23.227.38.32,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,121.7,818.8,
+2026-12-15T11:52:25+00:00,home,limelight.pk,23.227.38.32,,,classical,True,TLSv1.3,X25519,False,245,121.7,357.5,
+2026-12-15T11:52:28+00:00,home,stylo.pk,23.227.38.32,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1427,112.9,359.8,
+2026-12-15T11:52:30+00:00,home,stylo.pk,23.227.38.32,,,classical,True,TLSv1.3,X25519,False,241,112.9,394.8,
+2026-12-15T11:52:33+00:00,home,nadra.gov.pk,23.192.150.13,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,126.8,484.1,
+2026-12-15T11:52:35+00:00,home,nadra.gov.pk,23.192.150.13,,,classical,False,TLSv1.3,<NULL>,False,245,126.8,303.7,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:52:38+00:00,home,thenews.com.pk,104.18.83.16,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,130.8,589.8,
+2026-12-15T11:52:40+00:00,home,thenews.com.pk,104.18.83.16,,,classical,True,TLSv1.3,X25519,False,247,130.8,399.7,
+2026-12-15T11:52:43+00:00,home,cinejoy.pk,186.2.163.58,,,hybrid,True,TLSv1.3,X25519,False,1429,153.9,1033.9,
+2026-12-15T11:52:46+00:00,home,cinejoy.pk,186.2.163.58,,,classical,True,TLSv1.3,X25519,False,243,153.9,480.1,
+2026-12-15T11:52:50+00:00,home,whatmobile.com.pk,104.26.11.212,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1436,96.9,1307.2,
+2026-12-15T11:52:52+00:00,home,whatmobile.com.pk,104.26.11.212,,,classical,True,TLSv1.3,X25519,False,250,96.9,385.2,
+2026-12-15T11:52:55+00:00,home,weboc.gov.pk,175.107.219.203,,,hybrid,True,TLSv1.3,X25519,False,1431,137.2,586.5,
+2026-12-15T11:52:57+00:00,home,weboc.gov.pk,175.107.219.203,,,classical,True,TLSv1.3,X25519,False,245,137.2,471.9,
+2026-12-15T11:53:00+00:00,home,punjabhec.gov.pk,104.26.15.175,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1435,99.3,376.5,
+2026-12-15T11:53:02+00:00,home,punjabhec.gov.pk,104.26.15.175,,,classical,True,TLSv1.3,X25519,False,249,99.3,368.7,
+2026-12-15T11:53:05+00:00,home,nationalbroadband.pk,104.26.1.105,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1439,131.2,413.2,
+2026-12-15T11:53:07+00:00,home,nationalbroadband.pk,104.26.1.105,,,classical,True,TLSv1.3,X25519,False,253,131.2,397.7,
+2026-12-15T11:53:10+00:00,home,streamed.pk,146.19.248.132,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,154.9,448.5,
+2026-12-15T11:53:13+00:00,home,streamed.pk,146.19.248.132,,,classical,True,TLSv1.3,X25519,False,244,154.9,497.0,
+2026-12-15T11:53:15+00:00,home,ppsc.gop.pk,103.111.161.187,,,hybrid,False,TLSv1.3,<NULL>,False,1430,22.1,49.2,write:errno=104
+2026-12-15T11:53:17+00:00,home,ppsc.gop.pk,103.111.161.187,,,classical,False,TLSv1.3,<NULL>,False,244,22.1,61.5,write:errno=104
+2026-12-15T11:53:19+00:00,home,pknic.pk,127.0.0.1,,,hybrid,False,,,False,,,21.1,40A72EEBF5750000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+2026-12-15T11:53:21+00:00,home,pknic.pk,127.0.0.1,,,classical,False,,,False,,,23.9,40F7ED1E41740000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+2026-12-15T11:53:23+00:00,home,ibcc.edu.pk,162.159.137.54,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,22.0,210.5,
+2026-12-15T11:53:25+00:00,home,ibcc.edu.pk,162.159.137.54,,,classical,True,TLSv1.3,X25519,False,244,22.0,99.9,
+2026-12-15T11:53:28+00:00,home,bisefsd.edu.pk,104.21.71.186,,,hybrid,False,TLSv1.3,<NULL>,False,1433,96.0,226.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:53:30+00:00,home,bisefsd.edu.pk,104.21.71.186,,,classical,False,TLSv1.3,<NULL>,False,247,96.0,271.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:53:33+00:00,home,watch-movies.com.pk,172.67.207.213,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1438,105.6,393.7,
+2026-12-15T11:53:35+00:00,home,watch-movies.com.pk,172.67.207.213,,,classical,True,TLSv1.3,X25519,False,252,105.6,382.6,
+2026-12-15T11:53:37+00:00,home,link.net.pk,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-15T11:53:39+00:00,home,link.net.pk,,,,classical,False,,,False,,,,dns_failure
+2026-12-15T11:53:41+00:00,home,ptcl.net.pk,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-15T11:53:43+00:00,home,ptcl.net.pk,,,,classical,False,,,False,,,,dns_failure
+2026-12-15T11:53:46+00:00,home,cyber.net.pk,203.101.172.72,,,hybrid,True,TLSv1.3,X25519,False,1431,1028.5,138.7,
+2026-12-15T11:53:48+00:00,home,cyber.net.pk,203.101.172.72,,,classical,True,TLSv1.3,X25519,False,245,1028.5,91.9,
+2026-12-15T11:53:51+00:00,home,njp.gov.pk,175.107.60.230,,,hybrid,True,TLSv1.3,X25519,False,1429,23.1,223.1,
+2026-12-15T11:53:53+00:00,home,njp.gov.pk,175.107.60.230,,,classical,True,TLSv1.3,X25519,False,243,23.1,100.2,
+2026-12-15T11:53:55+00:00,home,dailytimes.com.pk,104.26.2.198,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1436,124.0,382.4,
+2026-12-15T11:53:58+00:00,home,dailytimes.com.pk,104.26.2.198,,,classical,True,TLSv1.3,X25519,False,250,124.0,365.6,
+2026-12-15T11:54:00+00:00,home,lums.edu.pk,111.68.103.174,,,hybrid,True,TLSv1.3,X25519,False,1430,20.8,87.7,
+2026-12-15T11:54:02+00:00,home,lums.edu.pk,111.68.103.174,,,classical,True,TLSv1.3,X25519,False,244,20.8,117.3,
+2026-12-15T11:54:04+00:00,home,nation.com.pk,65.109.88.147,,,hybrid,False,TLSv1.3,<NULL>,False,1432,186.6,394.6,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:54:07+00:00,home,nation.com.pk,65.109.88.147,,,classical,False,TLSv1.3,<NULL>,False,246,186.6,397.1,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:54:10+00:00,home,ntc.net.pk,203.101.184.82,,,hybrid,True,TLSv1.3,X25519,False,1429,224.6,1232.9,
+2026-12-15T11:54:13+00:00,home,ntc.net.pk,203.101.184.82,,,classical,True,TLSv1.3,X25519,False,243,224.6,622.1,
+2026-12-15T11:54:15+00:00,home,zong.com.pk,209.150.154.189,,,hybrid,True,TLSv1.3,X25519,False,1430,25.6,156.0,
+2026-12-15T11:54:17+00:00,home,zong.com.pk,209.150.154.189,,,classical,True,TLSv1.3,X25519,False,244,25.6,245.8,
+2026-12-15T11:54:20+00:00,home,pakistantoday.com.pk,104.21.16.1,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1439,174.4,616.0,
+2026-12-15T11:54:23+00:00,home,pakistantoday.com.pk,104.21.16.1,,,classical,True,TLSv1.3,X25519,False,253,174.4,393.0,
+2026-12-15T11:54:25+00:00,home,propakistani.pk,172.67.71.114,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1434,118.8,418.3,
+2026-12-15T11:54:28+00:00,home,propakistani.pk,172.67.71.114,,,classical,True,TLSv1.3,X25519,False,248,118.8,341.6,
+2026-12-15T11:54:30+00:00,home,connect.net.pk,115.42.65.248,,,hybrid,False,TLSv1.3,<NULL>,False,1433,24.7,90.8,write:errno=104
+2026-12-15T11:54:32+00:00,home,connect.net.pk,115.42.65.248,,,classical,False,TLSv1.3,<NULL>,False,247,24.7,64.6,write:errno=104
+2026-12-15T11:54:35+00:00,home,gudgk.edu.pk,172.67.75.200,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,120.6,442.2,
+2026-12-15T11:54:37+00:00,home,gudgk.edu.pk,172.67.75.200,,,classical,True,TLSv1.3,X25519,False,245,120.6,346.1,
+2026-12-15T11:54:39+00:00,home,mofa.gov.pk,43.250.84.145,,,hybrid,True,TLSv1.3,X25519,False,1430,24.0,177.7,
+2026-12-15T11:54:41+00:00,home,mofa.gov.pk,43.250.84.145,,,classical,True,TLSv1.3,X25519,False,244,24.0,157.2,
+2026-12-15T11:54:44+00:00,home,fbr.gov.pk,103.125.60.60,,,hybrid,True,TLSv1.3,X25519,False,1429,43.4,213.9,
+2026-12-15T11:54:46+00:00,home,fbr.gov.pk,103.125.60.60,,,classical,True,TLSv1.3,X25519,False,243,43.4,173.6,
+2026-12-15T11:54:48+00:00,home,hec.gov.pk,111.68.100.163,,,hybrid,True,TLSv1.3,X25519,False,1429,12.6,95.6,
+2026-12-15T11:54:50+00:00,home,hec.gov.pk,111.68.100.163,,,classical,True,TLSv1.3,X25519,False,243,12.6,59.3,
+2026-12-15T11:54:52+00:00,home,tes.com.pk,162.159.137.54,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,22.2,136.5,
+2026-12-15T11:54:54+00:00,home,tes.com.pk,162.159.137.54,,,classical,True,TLSv1.3,X25519,False,243,22.2,109.6,
+2026-12-15T11:54:57+00:00,home,dailypakistan.com.pk,65.109.77.254,,,hybrid,False,TLSv1.3,<NULL>,False,1439,175.6,381.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:54:59+00:00,home,dailypakistan.com.pk,65.109.77.254,,,classical,False,TLSv1.3,<NULL>,False,253,175.6,381.8,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:55:01+00:00,home,nust.edu.pk,111.68.101.98,,,hybrid,False,TLSv1.3,<NULL>,False,1430,5.1,53.3,write:errno=104
+2026-12-15T11:55:03+00:00,home,nust.edu.pk,111.68.101.98,,,classical,False,TLSv1.3,<NULL>,False,244,5.1,34.6,write:errno=104
+2026-12-15T11:55:07+00:00,home,pitb.gov.pk,103.226.216.195,,,hybrid,True,TLSv1.3,X25519,False,1430,1021.1,1112.4,
+2026-12-15T11:55:10+00:00,home,pitb.gov.pk,103.226.216.195,,,classical,True,TLSv1.3,X25519,False,244,1021.1,1063.2,
+2026-12-15T11:55:13+00:00,home,pu.edu.pk,111.68.103.27,,,hybrid,False,TLSv1.3,<NULL>,False,1428,23.2,46.4,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:55:15+00:00,home,pu.edu.pk,111.68.103.27,,,classical,False,TLSv1.3,<NULL>,False,242,23.2,53.2,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:55:17+00:00,home,jazz.com.pk,172.66.168.19,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,131.6,431.9,
+2026-12-15T11:55:20+00:00,home,jazz.com.pk,172.66.168.19,,,classical,True,TLSv1.3,X25519,False,244,131.6,363.7,
+2026-12-15T11:55:22+00:00,home,rozee.pk,104.26.15.193,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1427,109.2,371.1,
+2026-12-15T11:55:24+00:00,home,rozee.pk,104.26.15.193,,,classical,True,TLSv1.3,X25519,False,241,109.2,397.7,
+2026-12-15T11:55:27+00:00,home,outfitters.com.pk,23.227.38.32,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1436,118.0,373.4,
+2026-12-15T11:55:29+00:00,home,outfitters.com.pk,23.227.38.32,,,classical,True,TLSv1.3,X25519,False,250,118.0,372.7,
+2026-12-15T11:55:32+00:00,home,highfy.pk,23.227.38.32,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,118.8,428.6,
+2026-12-15T11:55:34+00:00,home,highfy.pk,23.227.38.32,,,classical,True,TLSv1.3,X25519,False,242,118.8,392.5,
+2026-12-15T11:55:36+00:00,home,foodpanda.pk,104.18.33.30,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,24.3,132.7,
+2026-12-15T11:55:39+00:00,home,foodpanda.pk,104.18.33.30,,,classical,True,TLSv1.3,X25519,False,245,24.3,104.3,
+2026-12-15T11:55:42+00:00,home,bunkr.pk,91.149.226.80,,,hybrid,True,TLSv1.3,X25519,False,1427,172.5,1071.4,
+2026-12-15T11:55:45+00:00,home,bunkr.pk,91.149.226.80,,,classical,True,TLSv1.3,X25519,False,241,172.5,513.5,
+2026-12-15T11:55:47+00:00,home,arabnews.pk,104.26.7.3,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,119.8,585.3,
+2026-12-15T11:55:50+00:00,home,arabnews.pk,104.26.7.3,,,classical,True,TLSv1.3,X25519,False,244,119.8,394.5,
+2026-12-15T11:55:52+00:00,home,pta.gov.pk,175.107.60.231,,,hybrid,True,TLSv1.3,X25519,False,1429,24.8,243.8,
+2026-12-15T11:55:54+00:00,home,pta.gov.pk,175.107.60.231,,,classical,True,TLSv1.3,X25519,False,243,24.8,115.8,
+2026-12-15T11:55:57+00:00,home,marham.pk,104.26.9.204,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,105.9,414.0,
+2026-12-15T11:55:59+00:00,home,marham.pk,104.26.9.204,,,classical,True,TLSv1.3,X25519,False,242,105.9,375.4,
+2026-12-15T11:56:02+00:00,home,comsats.edu.pk,172.66.171.108,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,116.8,538.2,
+2026-12-15T11:56:04+00:00,home,comsats.edu.pk,172.66.171.108,,,classical,True,TLSv1.3,X25519,False,247,116.8,401.4,
+2026-12-15T11:56:07+00:00,home,cpsp.edu.pk,111.68.111.15,,,hybrid,True,TLSv1.3,X25519,False,1430,28.1,263.0,
+2026-12-15T11:56:09+00:00,home,cpsp.edu.pk,111.68.111.15,,,classical,True,TLSv1.3,X25519,False,244,28.1,113.3,
+2026-12-15T11:56:11+00:00,home,siasat.pk,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-15T11:56:13+00:00,home,siasat.pk,,,,classical,False,,,False,,,,dns_failure
+2026-12-15T11:56:15+00:00,home,express.pk,104.17.205.75,,,hybrid,False,TLSv1.3,<NULL>,False,1429,132.2,292.3,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:56:18+00:00,home,express.pk,104.17.205.75,,,classical,False,TLSv1.3,<NULL>,False,243,132.2,263.7,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:56:21+00:00,home,annas-archive.pk,186.2.163.174,,,hybrid,True,TLSv1.3,X25519,False,1435,155.8,622.7,
+2026-12-15T11:56:23+00:00,home,annas-archive.pk,186.2.163.174,,,classical,True,TLSv1.3,X25519,False,249,155.8,462.4,
+2026-12-15T11:56:26+00:00,home,psx.com.pk,52.128.23.16,,,hybrid,True,TLSv1.3,X25519,False,1429,151.2,695.6,
+2026-12-15T11:56:28+00:00,home,psx.com.pk,52.128.23.16,,,classical,True,TLSv1.3,X25519,False,243,151.2,512.6,
+2026-12-15T11:56:31+00:00,home,crossstitch.pk,23.227.38.65,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,99.8,645.2,
+2026-12-15T11:56:34+00:00,home,crossstitch.pk,23.227.38.65,,,classical,True,TLSv1.3,X25519,False,247,99.8,399.1,
+2026-12-15T11:56:36+00:00,home,naheed.pk,34.249.138.229,,,hybrid,False,TLSv1.3,<NULL>,False,1428,171.1,481.2,"<<< TLS 1.3, Alert [length 0002], warning close_notify"
+2026-12-15T11:56:39+00:00,home,naheed.pk,34.249.138.229,,,classical,False,TLSv1.3,<NULL>,False,242,171.1,370.4,"<<< TLS 1.3, Alert [length 0002], warning close_notify"
+2026-12-15T11:56:41+00:00,home,umt.edu.pk,104.26.8.133,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,132.1,435.8,
+2026-12-15T11:56:44+00:00,home,umt.edu.pk,104.26.8.133,,,classical,True,TLSv1.3,X25519,False,243,132.1,418.4,
+2026-12-15T11:56:46+00:00,home,fbise.edu.pk,104.26.14.233,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,103.4,381.7,
+2026-12-15T11:56:49+00:00,home,fbise.edu.pk,104.26.14.233,,,classical,True,TLSv1.3,X25519,False,245,103.4,425.2,
+2026-12-15T11:56:52+00:00,home,tvapp1.pk,81.17.30.74,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,133.8,501.0,
+2026-12-15T11:56:54+00:00,home,tvapp1.pk,81.17.30.74,,,classical,True,TLSv1.3,X25519,False,242,133.8,544.7,
+2026-12-15T11:56:56+00:00,home,nu.edu.pk,203.124.44.78,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,54.5,159.6,
+2026-12-15T11:56:59+00:00,home,nu.edu.pk,203.124.44.78,,,classical,True,TLSv1.3,X25519,False,242,54.5,369.5,
+2026-12-15T11:57:02+00:00,home,bahria.edu.pk,111.68.99.6,,,hybrid,True,TLSv1.3,X25519,False,1432,27.8,885.2,
+2026-12-15T11:57:04+00:00,home,bahria.edu.pk,111.68.99.6,,,classical,True,TLSv1.3,X25519,False,246,27.8,586.2,
+2026-12-15T11:57:07+00:00,home,jazzcash.com.pk,172.67.70.2,,,hybrid,False,TLSv1.3,<NULL>,False,1434,122.5,319.5,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:57:09+00:00,home,jazzcash.com.pk,172.67.70.2,,,classical,False,TLSv1.3,<NULL>,False,248,122.5,270.4,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:57:11+00:00,home,unze.com.pk,23.227.38.69,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,102.5,376.4,
+2026-12-15T11:57:14+00:00,home,unze.com.pk,23.227.38.69,,,classical,True,TLSv1.3,X25519,False,244,102.5,355.9,
+2026-12-15T11:57:16+00:00,home,superior.edu.pk,104.21.73.144,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1434,130.3,385.9,
+2026-12-15T11:57:19+00:00,home,superior.edu.pk,104.21.73.144,,,classical,True,TLSv1.3,X25519,False,248,130.3,387.9,
+2026-12-15T11:57:21+00:00,home,uol.edu.pk,172.66.170.182,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,124.7,398.9,
+2026-12-15T11:57:24+00:00,home,uol.edu.pk,172.66.170.182,,,classical,True,TLSv1.3,X25519,False,243,124.7,432.2,
+2026-12-15T11:57:26+00:00,home,dgip.gov.pk,43.250.84.159,,,hybrid,True,TLSv1.3,X25519,False,1430,27.2,250.0,
+2026-12-15T11:57:28+00:00,home,dgip.gov.pk,43.250.84.159,,,classical,True,TLSv1.3,X25519,False,244,27.2,99.4,
+2026-12-15T11:57:31+00:00,home,beoe.gov.pk,104.26.4.182,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,117.0,400.0,
+2026-12-15T11:57:33+00:00,home,beoe.gov.pk,104.26.4.182,,,classical,True,TLSv1.3,X25519,False,244,117.0,384.4,
+2026-12-15T11:57:35+00:00,home,jazztv.pk,119.160.12.28,,,hybrid,True,TLSv1.3,X25519,False,1428,33.0,165.7,
+2026-12-15T11:57:37+00:00,home,jazztv.pk,119.160.12.28,,,classical,True,TLSv1.3,X25519,False,242,33.0,142.6,
+2026-12-15T11:57:40+00:00,home,express.com.pk,104.21.72.31,,,hybrid,False,TLSv1.3,<NULL>,False,1433,122.6,273.1,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:57:42+00:00,home,express.com.pk,104.21.72.31,,,classical,False,TLSv1.3,<NULL>,False,247,122.6,267.2,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:57:45+00:00,home,nts.org.pk,172.67.203.71,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,123.6,375.2,
+2026-12-15T11:57:47+00:00,home,nts.org.pk,172.67.203.71,,,classical,True,TLSv1.3,X25519,False,243,123.6,377.3,
+2026-12-15T11:57:49+00:00,home,sbp.org.pk,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-15T11:57:51+00:00,home,sbp.org.pk,,,,classical,False,,,False,,,,dns_failure
+2026-12-15T11:57:53+00:00,home,fpsc.gov.pk,43.250.84.65,,,hybrid,True,TLSv1.3,X25519,False,1430,25.0,166.0,
+2026-12-15T11:57:56+00:00,home,fpsc.gov.pk,43.250.84.65,,,classical,True,TLSv1.3,X25519,False,244,25.0,125.6,
+2026-12-15T11:57:58+00:00,home,usindh.edu.pk,176.9.92.94,,,hybrid,True,TLSv1.3,X25519,False,1432,164.1,660.8,
+2026-12-15T11:58:01+00:00,home,usindh.edu.pk,176.9.92.94,,,classical,True,TLSv1.3,X25519,False,246,164.1,485.3,
+2026-12-15T11:58:03+00:00,home,alfatah.pk,23.227.38.65,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,117.5,390.5,
+2026-12-15T11:58:06+00:00,home,alfatah.pk,23.227.38.65,,,classical,True,TLSv1.3,X25519,False,243,117.5,371.7,
+2026-12-15T11:58:08+00:00,home,ucp.edu.pk,162.159.135.42,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,23.5,143.9,
+2026-12-15T11:58:10+00:00,home,ucp.edu.pk,162.159.135.42,,,classical,True,TLSv1.3,X25519,False,243,23.5,102.0,
+2026-12-15T11:58:12+00:00,home,punjab-zameen.gov.pk,160.22.38.22,,,hybrid,False,TLSv1.3,<NULL>,False,1439,10.1,40.5,write:errno=104
+2026-12-15T11:58:14+00:00,home,punjab-zameen.gov.pk,160.22.38.22,,,classical,False,TLSv1.3,<NULL>,False,253,10.1,268.9,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:58:17+00:00,home,digiskills.pk,58.27.231.139,,,hybrid,False,TLSv1.3,<NULL>,False,1432,15.5,130.0,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:58:19+00:00,home,digiskills.pk,58.27.231.139,,,classical,False,TLSv1.3,<NULL>,False,246,15.5,56.3,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:58:21+00:00,home,postex.pk,172.66.155.108,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,114.7,414.7,
+2026-12-15T11:58:24+00:00,home,postex.pk,172.66.155.108,,,classical,True,TLSv1.3,X25519,False,242,114.7,417.4,
+2026-12-15T11:58:26+00:00,home,app.com.pk,172.67.184.85,,,hybrid,False,TLSv1.3,<NULL>,False,1429,120.7,319.3,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:58:29+00:00,home,app.com.pk,172.67.184.85,,,classical,False,TLSv1.3,<NULL>,False,243,120.7,256.1,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-15T11:58:31+00:00,home,iub.edu.pk,121.52.159.138,,,hybrid,False,TLSv1.3,<NULL>,False,1429,18.6,500.2,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:58:33+00:00,home,iub.edu.pk,121.52.159.138,,,classical,False,TLSv1.3,<NULL>,False,243,18.6,79.2,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-15T11:58:36+00:00,home,ogomovies1.com.pk,104.26.6.251,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1436,117.3,587.4,
+2026-12-15T11:58:39+00:00,home,ogomovies1.com.pk,104.26.6.251,,,classical,True,TLSv1.3,X25519,False,250,117.3,379.6,
+2026-12-15T11:58:41+00:00,home,pmyp.gov.pk,43.250.84.153,,,hybrid,True,TLSv1.3,X25519,False,1430,26.6,126.6,
+2026-12-15T11:58:43+00:00,home,pmyp.gov.pk,43.250.84.153,,,classical,True,TLSv1.3,X25519,False,244,26.6,199.2,
+2026-12-15T11:58:46+00:00,home,mariab.pk,172.67.130.10,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,115.2,441.9,
+2026-12-15T11:58:48+00:00,home,mariab.pk,172.67.130.10,,,classical,True,TLSv1.3,X25519,False,242,115.2,368.7,
+2026-12-15T11:58:51+00:00,home,khazanay.pk,23.227.38.32,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,121.3,813.3,
+2026-12-15T11:58:54+00:00,home,khazanay.pk,23.227.38.32,,,classical,True,TLSv1.3,X25519,False,244,121.3,398.1,
+2026-12-15T11:58:56+00:00,home,chasevalue.pk,23.227.38.32,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,100.6,416.4,
+2026-12-15T11:58:59+00:00,home,chasevalue.pk,23.227.38.32,,,classical,True,TLSv1.3,X25519,False,246,100.6,414.8,
